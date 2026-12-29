@@ -1,0 +1,8 @@
+pandas
+requests
+lxml
+pycountry
+scikit-learn
+numpy
+matplotlib
+seaborn

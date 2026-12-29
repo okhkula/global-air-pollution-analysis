@@ -32,6 +32,10 @@ The Wikipedia table uses a different measurement type, so it is filtered out dur
 - **Qatar** has the highest average PM2.5 over the period, followed by Bangladesh and Saudi Arabia.
 - **Mongolia** and **Jordan** have the highest average yearly increase; **Estonia** and **Lithuania** have the largest average yearly decrease (about 3% a year).
 
+![Average country-level PM2.5 from 1990 to 2023](images/pm25-trend.png)
+
+![Top 10 countries by average PM2.5](images/top-10-countries.png)
+
 ## 🤖 Model results
 
 Models were trained on earlier years and tested on 2017–2023, using country, year and the previous year's PM2.5 value.
