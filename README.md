@@ -61,7 +61,7 @@ Models were trained on earlier years and tested on 2017–2023, using country, y
 
 ## ▶️ Running it
 
-[Open the notebook in Google Colab](https://colab.research.google.com/github/okhkula/Global-Air-Pollution-Data-Integration-and-Analysis-/blob/main/Global_Air_Pollution_Data_Integration_and_Analysis.ipynb) and select **Runtime → Run all**. The data is downloaded automatically, so an internet connection is needed. Results may change if the sources are updated.
+[Open the notebook in Google Colab](https://colab.research.google.com/github/okhkula/global-air-pollution-analysis/blob/main/Global_Air_Pollution_Data_Integration_and_Analysis.ipynb) and select **Runtime → Run all**. The data is downloaded automatically, so an internet connection is needed. Results may change if the sources are updated.
 
 To run it in Jupyter instead, remove the `google.colab` download lines in the Data Loading section.
 
