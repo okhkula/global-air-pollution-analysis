@@ -4,6 +4,8 @@
 
 An end-to-end data pipeline that collects **PM2.5 air pollution data** from CSV, HTML and JSON sources, cleans it into one dataset covering **200 countries from 1990 to 2023**, then explores the trends and predicts PM2.5 levels one year ahead.
 
+Team project for the **Data Engineering** course (Ajman University).
+
 ## 🔍 Pipeline
 
 1. **Extract:** 16,788 records from three sources
